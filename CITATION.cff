@@ -59,9 +59,7 @@ identifiers:
 references:
   - type: article
     title: >-
-      Histology-based prognostic signals fail to generalize beyond clinical variables in breast
-      cancer recurrence prediction: systematic model development and frozen external validation
-      on TCGA-BRCA
+      Score collapse as a transport-failure diagnostic: frozen validation of a histology-based recurrence model across three breast cancer cohorts
     # status: unpublished while under review; update with the journal DOI on acceptance.
     authors:
       - family-names: "Shu"
