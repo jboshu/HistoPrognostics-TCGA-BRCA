@@ -1,0 +1,4 @@
+layer,n,mean,sd,lo,hi,iqr
+internal test (n=157),157,0.4888,0.0584,0.3297,0.6371,0.0633
+L1 random holdout,262,0.4884,0.0251,0.4174,0.553,0.0387
+TSS cross-site pooled,507,0.4933,0.0172,0.4485,0.5401,0.0175

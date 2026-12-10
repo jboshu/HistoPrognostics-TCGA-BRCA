@@ -1,0 +1,22 @@
+{
+ "created": "2026-08-19 07:40:49",
+ "files": {
+  "phikon-v2/model.safetensors": "261ae680fa699b3b951597fd57aa19c02ef735805acb104b93af69b36d928569",
+  "phikon-v2/config.json": "31b069a93e6b68741aba703e9b44b01c2e0d00a251023fde2af8e6fd80bc77fc",
+  "mil_checkpoints/exp800_linear_adam/0_network_weights_best.pth": "85f4dba9a4da4e9a684e8a6e2373510ef8b711438017c6093746d5d1e5022d11",
+  "mil_checkpoints/exp800_linear_adam/1_network_weights_best.pth": "48122fb9d015540e57f7bb9219f98f59a755b6574281ee576e5f42bc21d5f418",
+  "mil_checkpoints/exp800_linear_adam/2_network_weights_best.pth": "42196842c7354680d72c65168d237816157700eeae848e1a90b122b032d812fd",
+  "mil_checkpoints/exp800_linear_adam/3_network_weights_best.pth": "7a0ed7d53b25635c4f4021ace827ea3d9bf786b2b28e4af04a803bce87405a93",
+  "mil_checkpoints/exp800_linear_adam/4_network_weights_best.pth": "77d182677f59d4ab98950c637d99079ca8fc579b2dcc4b4afb2cb0dc39f66e8a",
+  "mil_checkpoints/exp800_clinical_adam/0_network_weights_best.pth": "08033164fabaf38b6f91bfc06bd695e9e69a0fdcceb0755b5c4e6db821467c14",
+  "mil_checkpoints/exp800_clinical_adam/1_network_weights_best.pth": "c705de5cc633db044fcfa68efc3bcce55ff6f7c98acfceb2025e62da468b7416",
+  "mil_checkpoints/exp800_clinical_adam/2_network_weights_best.pth": "e42db77383e03d37abaf9dcc15976bf51601866708abb284b5bc2dc6d39e0c0d",
+  "mil_checkpoints/exp800_clinical_adam/3_network_weights_best.pth": "b1116cf85d4a268354c8d214ab28e35e6b46961dcd35acfe2d72a627db7c0e94",
+  "mil_checkpoints/exp800_clinical_adam/4_network_weights_best.pth": "c06254fd5d485780c943d13a1a3302fd743bd3c33cedd2551ae3b716b8aef8db",
+  "mil_checkpoints/exp800_clinical_only_auc/0_network_weights_best.pth": "1b65770c83f7fed621ea61bee7a8948831a30a555b678be6214ce4d857b79151",
+  "mil_checkpoints/exp800_clinical_only_auc/1_network_weights_best.pth": "e54c962d6a1cec84315382b49265e0bb1efcc332fa8869846c169fee01b8bad8",
+  "mil_checkpoints/exp800_clinical_only_auc/2_network_weights_best.pth": "ef2142cbd937e6c8b476fc197c4102cbeb6c2de3999f290691adaf113aae3f39",
+  "mil_checkpoints/exp800_clinical_only_auc/3_network_weights_best.pth": "b9b71c1135b0e196b82d8ba1b8e5ae91cb44951f92e88e69b83e12120f8ccc55",
+  "mil_checkpoints/exp800_clinical_only_auc/4_network_weights_best.pth": "db2c9674827dc3c005dedcd0bf099102af25741667fbae7db58e61ecaa520a7b"
+ }
+}

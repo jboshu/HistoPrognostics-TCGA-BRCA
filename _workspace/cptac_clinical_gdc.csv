@@ -1,0 +1,135 @@
+patient,age_days,stage_raw,histology,tumor_grade,gender,race
+22BR005,16759.0,Stage IIB,Infiltrating duct and lobular carcinoma,Not Reported,,white
+05BR001,25549.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+18BR002,23390.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR018,19862.0,Stage IIIA,"Infiltrating lobular carcinoma, NOS",Not Reported,,white
+11BR022,17763.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+09BR004,27496.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR042,26067.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR024,29473.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+05BR016,28530.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+01BR009,,Not Reported,Not Reported,Not Reported,,black or african american
+05BR029,22599.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+03BR004,32363.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+01BR023,,Not Reported,Not Reported,Not Reported,,white
+11BR038,17215.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+20BR005,17276.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,black or african american
+11BR006,19892.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+16BR012,14599.0,Stage IIIC,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+20BR007,19679.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,black or african american
+01BR040,14599.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,black or african american
+11BR011,26097.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+21BR001,,Not Reported,Not Reported,Not Reported,,white
+06BR003,27374.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,not reported
+03BR005,22417.0,Stage IIA,"Infiltrating lobular carcinoma, NOS",Not Reported,,white
+05BR026,26097.0,Stage IIA,"Infiltrating lobular carcinoma, NOS",Not Reported,,white
+18BR004,28013.0,Stage IIA,Infiltrating duct and mucinous carcinoma,Not Reported,,white
+11BR020,13687.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+18BR017,26492.0,Stage IA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+100004028,17945.0,Not Reported,Not Reported,Not Reported,,black or african american
+11BR056,19284.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+11BR003,19527.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+20BR008,26249.0,Stage IIIB,Intraductal papillary carcinoma,Not Reported,,black or african american
+11BR072,25793.0,Stage IIIC,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR051,23877.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR027,27770.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR040,24667.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+05BR058,15329.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,black or african american
+11BR019,22173.0,Stage IIA,Infiltrating duct and lobular carcinoma,Not Reported,,white
+11BR047,21595.0,Stage IIA,"Infiltrating lobular carcinoma, NOS",Not Reported,,asian
+11BR054,30781.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+05BR055,30903.0,Stage IA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+06BR006,18614.0,Not Reported,"Infiltrating duct carcinoma, NOS",Not Reported,,not reported
+03BR011,25945.0,Stage IIIA,Invasive lobular carcinoma,Not Reported,,white
+11BR069,23755.0,Stage IIA,"Infiltrating lobular carcinoma, NOS",Not Reported,,asian
+14BR005,28530.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+05BR042,14599.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR023,21322.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+01BR015,12774.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+14BR014,21565.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+01BR010,,Not Reported,Not Reported,Not Reported,,black or african american
+100004012,19253.0,Not Reported,Not Reported,Not Reported,,white
+11BR055,20531.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR050,19709.0,Stage IIA,Mucinous carcinoma,Not Reported,,asian
+01BR043,21747.0,Stage II,"Adenocarcinoma, NOS",Not Reported,,white
+18BR007,23359.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR017,27283.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR059,16759.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+09BR007,28287.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+13BR009,27374.0,Stage IIIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+18BR006,22721.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+20BR002,32872.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+05BR051,23603.0,Stage IA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+03BR012,16942.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+05BR003,13717.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+05BR005,18249.0,Stage IA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR013,25549.0,Stage IIA,"Infiltrating lobular carcinoma, NOS",Not Reported,,white
+01BR031,22264.0,Stage III,"Infiltrating duct carcinoma, NOS",Not Reported,,black or african american
+11BR014,14356.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+09BR005,14143.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+03BR013,19010.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,not reported
+604,14964.0,Not Reported,Not Reported,Not Reported,,black or african american
+11BR043,13352.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+05BR052,22751.0,Stage IA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR004,19892.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+03BR010,28652.0,Stage IIA,"Infiltrating lobular carcinoma, NOS",Not Reported,,white
+18BR016,26918.0,Stage IA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR015,21869.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+01BR042,21139.0,Stage II,"Infiltrating duct carcinoma, NOS",Not Reported,,black or african american
+11BR016,11284.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+05BR031,17002.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR030,18462.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+11BR028,20196.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+01BR033,14599.0,Stage III,"Infiltrating lobular carcinoma, NOS",Not Reported,,black or african american
+1488,18249.0,Not Reported,Not Reported,Not Reported,,white
+11BR073,23572.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+05BR045,22264.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+01BR030,30659.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,black or african american
+05BR004,,Not Reported,Not Reported,Not Reported,,white
+15BR003,,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+01BR017,16424.0,Stage III,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+18BR010,14934.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+01BR032,15329.0,Stage IIIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+03BR006,15512.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,not reported
+05BR044,22903.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+05BR009,23299.0,Stage IIIC,"Infiltrating lobular carcinoma, NOS",Not Reported,,white
+11BR010,12957.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+18BR009,23177.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR031,18432.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+01BR025,22629.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,black or african american
+11BR053,22477.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR044,17519.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR058,23937.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+01BR001,20074.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,black or african american
+11BR032,18067.0,Stage IIA,"Infiltrating lobular carcinoma, NOS",Not Reported,,asian
+11BR049,16729.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+100002921,21534.0,Not Reported,Not Reported,Not Reported,,white
+18BR019,24819.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+01BR018,24089.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR012,28226.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+22BR006,19922.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,black or african american
+03BR002,22112.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR074,24150.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+05BR043,18249.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+18BR003,24029.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+06BR005,21169.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,not reported
+11BR080,24941.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+14BR008,24089.0,Stage IIIA,"Infiltrating lobular carcinoma, NOS",Not Reported,,white
+100003304,22112.0,Not Reported,Not Reported,Not Reported,,black or african american
+11BR009,15877.0,Stage IIIC,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+09BR001,,Not Reported,Not Reported,Not Reported,,black or african american
+01BR020,,Not Reported,Not Reported,Not Reported,,not reported
+01BR008,,Not Reported,Not Reported,Not Reported,,black or african american
+05BR038,19040.0,Stage IA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR075,28956.0,Stage IIIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR060,19284.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+01BR044,30994.0,Stage III,"Squamous cell carcinoma, NOS",Not Reported,,white
+20BR006,23877.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+21BR010,25914.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+20BR001,29929.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,black or african american
+06BR014,18614.0,Stage IIB,"Infiltrating duct carcinoma, NOS",Not Reported,,not reported
+01BR027,29199.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,black or african american
+11BR025,28257.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,white
+11BR036,18736.0,Stage IIA,"Infiltrating duct carcinoma, NOS",Not Reported,,asian
+01BR026,,Not Reported,Not Reported,Not Reported,,white
+21BR002,,Not Reported,Not Reported,Not Reported,,white

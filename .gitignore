@@ -1,0 +1,64 @@
+# ---- data & slides (never versioned) ----
+*.svs
+*.dcm
+*.ndpi
+*.mrxs
+*.tif
+*.tiff
+*.jpeg
+*.jpg
+data/
+TCGA-BRCA/
+cptac_brca/
+holdout_clinical_xml/
+
+# ---- cached features (rebuildable, very large) ----
+contrastive/data/
+embeddings/
+embeddings_*/
+tiles/
+tile_*/
+
+# ---- training intermediates (rebuildable) ----
+mil/results_*/
+mil/resultsexp*/
+mil/temp/
+results_*/
+acceptance/stageb_full_work/
+*.part
+
+# ---- third-party model weights (re-download from upstream) ----
+L2_multicenter/inference_package/weights/phikon-v2/*.safetensors
+L2_multicenter/inference_package/weights/phikon-v2/*.bin
+
+# ---- keep the released linear heads + manifests ----
+!L2_multicenter/inference_package/weights/mil_checkpoints/**
+!L2_multicenter/inference_package/weights/WEIGHTS_MANIFEST.json
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# ---- os / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ---- local scratch ----
+_workspace/figures_v1_backup/
+*.log
+
+# ---- assistant / IDE artefacts (not part of the release) ----
+.qoder/
+.workbuddy/
+
+# ---- pretrained backbones and training outputs (NOT released) ----
+contrastive/models/
+mil/results/
+L2_multicenter/inference_package/weights/phikon-v2/

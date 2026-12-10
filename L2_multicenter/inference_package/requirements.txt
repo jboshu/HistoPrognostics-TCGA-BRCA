@@ -1,0 +1,28 @@
+# L2 离线推理包依赖（与开发环境一致；torch 后端按目标机选择）
+#
+# torch 后端三选一（目标机安装其一即可）:
+#   CPU     : pip install torch==2.9.1 torchvision==0.24.1 --index-url https://download.pytorch.org/whl/cpu
+#   CUDA    : pip install torch==2.9.1 torchvision==0.24.1 --index-url https://download.pytorch.org/whl/cu126
+#   ROCm    : pip install torch==2.9.1 torchvision==0.24.1   (开发机: +rocm7.2.1)
+torch>=2.9.1
+torchvision>=0.24.1
+
+transformers==5.13.0
+safetensors==0.8.0
+timm==1.0.27
+
+numpy==2.5.0
+pandas==2.3.3
+openpyxl==3.1.5
+scipy==1.18.0
+scikit-image==0.26.0
+opencv-python==4.13.0.92
+Pillow==12.3.0
+matplotlib==3.11.0
+tqdm==4.68.3
+
+# WSI 读取 (还需系统级 OpenSlide 二进制, 见 README 环境章节)
+openslide-python==1.4.6
+
+# 仅生存分析/评估脚本需要; 纯推理可省略
+lifelines==0.30.3

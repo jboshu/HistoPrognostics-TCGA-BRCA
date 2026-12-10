@@ -1,0 +1,16 @@
+{
+ "n_patients": 262,
+ "recurrence": {
+  "No": 232,
+  "Yes": 29,
+  "missing": 1
+ },
+ "missing_clinical": {
+  "ER": 37,
+  "PR": 38,
+  "HER2": 38,
+  "Stage": 1,
+  "Grade": 0,
+  "Age": 0
+ }
+}

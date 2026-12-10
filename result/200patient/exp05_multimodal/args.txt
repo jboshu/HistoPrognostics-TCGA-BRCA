@@ -1,0 +1,40 @@
+{
+  "dir_images": "G:\\TCGA-BRCA\\data\\extracted_tiles_front_20x",
+  "dir_embeddings": "E:\\work\\HistoPrognostics-main\\contrastive\\data\\embeddings_front_20x_unsupervised",
+  "patient_set_split": "G:\\TCGA-BRCA\\patient_set_split.xlsx",
+  "clinical_dataframe": "G:\\TCGA-BRCA\\clinical_data.xlsx",
+  "dir_results": "G:\\TCGA-BRCA\\mil\\results\\",
+  "experiment_name": "exp05_multimodal",
+  "classes": [
+    "No_Recurrence",
+    "Recurrence"
+  ],
+  "clinical_data": [
+    "Age",
+    "Gender",
+    "ER_status"
+  ],
+  "data_augmentation": false,
+  "only_images": false,
+  "only_clinical": false,
+  "aggregation": "attentionMIL",
+  "iterations": 5,
+  "epochs": 200,
+  "max_instances": 64,
+  "criterion": "auc",
+  "opt_name": "sgd",
+  "lr": 0.01,
+  "loss_function": "tversky",
+  "early_stopping": true,
+  "scheduler": true,
+  "neurons_1": 1024,
+  "neurons_2": 4096,
+  "neurons_3": 2048,
+  "neurons_att_1": 1024,
+  "neurons_att_2": 4096,
+  "dropout_rate": 0.2,
+  "tfl_alpha": 0.9,
+  "tfl_gamma": 2,
+  "class_weights_enable": true,
+  "virtual_batch_size": 1
+}

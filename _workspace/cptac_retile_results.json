@@ -1,0 +1,326 @@
+[
+ {
+  "case": "03BR012_23ae5c61",
+  "tiles": 1306,
+  "seconds": 25.7,
+  "ok": true
+ },
+ {
+  "case": "01BR032_a395baa9",
+  "tiles": 5044,
+  "seconds": 69.6,
+  "ok": true
+ },
+ {
+  "case": "03BR002_0af1824f",
+  "tiles": 1708,
+  "seconds": 29.8,
+  "ok": true
+ },
+ {
+  "case": "03BR005_007408e9",
+  "tiles": 1340,
+  "seconds": 14.3,
+  "ok": true
+ },
+ {
+  "case": "03BR014_a69d5f51",
+  "tiles": 644,
+  "seconds": 8.6,
+  "ok": true
+ },
+ {
+  "case": "05BR004_5090e9fb",
+  "tiles": 1767,
+  "seconds": 26.6,
+  "ok": true
+ },
+ {
+  "case": "05BR026_8203bec8",
+  "tiles": 358,
+  "seconds": 3.8,
+  "ok": true
+ },
+ {
+  "case": "01BR021_585803f3",
+  "tiles": 720,
+  "seconds": 10.4,
+  "ok": true
+ },
+ {
+  "case": "01BR026_4035add5",
+  "tiles": 2358,
+  "seconds": 43.6,
+  "ok": true
+ },
+ {
+  "case": "05BR010_33bd716d",
+  "tiles": 799,
+  "seconds": 13.2,
+  "ok": true
+ },
+ {
+  "case": "05BR032_f7de4745",
+  "tiles": 18625,
+  "seconds": 254.4,
+  "ok": true
+ },
+ {
+  "case": "05BR045_5ad1c780",
+  "tiles": 618,
+  "seconds": 8.9,
+  "ok": true
+ },
+ {
+  "case": "11BR011_00999c79",
+  "tiles": 10219,
+  "seconds": 224.2,
+  "ok": true
+ },
+ {
+  "case": "11BR022_e02fb1cb",
+  "tiles": 5662,
+  "seconds": 97.2,
+  "ok": true
+ },
+ {
+  "case": "11BR025_77c286ee",
+  "tiles": 0,
+  "seconds": 1.1,
+  "ok": false
+ },
+ {
+  "case": "14BR008_b9fc1818",
+  "tiles": 2395,
+  "seconds": 29.4,
+  "ok": true
+ },
+ {
+  "case": "18BR007_b6d2fc15",
+  "tiles": 0,
+  "seconds": 172.0,
+  "ok": false
+ },
+ {
+  "case": "01BR022_3145addc",
+  "tiles": 3189,
+  "seconds": 45.2,
+  "ok": true
+ },
+ {
+  "case": "11BR005_22f50cdf",
+  "tiles": 0,
+  "seconds": 66.5,
+  "ok": false
+ },
+ {
+  "case": "11BR009_bfdc1a07",
+  "tiles": 14730,
+  "seconds": 231.0,
+  "ok": true
+ },
+ {
+  "case": "11BR050_46bd4a94",
+  "tiles": 7833,
+  "seconds": 128.5,
+  "ok": true
+ },
+ {
+  "case": "14BR005_7bddf1b4",
+  "tiles": 855,
+  "seconds": 16.0,
+  "ok": true
+ },
+ {
+  "case": "14BR023_7ebe32c8",
+  "tiles": 2434,
+  "seconds": 42.9,
+  "ok": true
+ },
+ {
+  "case": "18BR016_ad0d2be0",
+  "tiles": 3780,
+  "seconds": 64.8,
+  "ok": true
+ },
+ {
+  "case": "05BR002_f2e70523",
+  "tiles": 0,
+  "seconds": 78.4,
+  "ok": false
+ },
+ {
+  "case": "11BR024_f9747085",
+  "tiles": 0,
+  "seconds": 493.5,
+  "ok": false
+ },
+ {
+  "case": "11BR042_3601e6f0",
+  "tiles": 0,
+  "seconds": 98.4,
+  "ok": false
+ },
+ {
+  "case": "11BR077_7604cb61",
+  "tiles": 0,
+  "seconds": 35.5,
+  "ok": false
+ },
+ {
+  "case": "13BR009_ee7b4584",
+  "tiles": 0,
+  "seconds": 35.2,
+  "ok": false
+ },
+ {
+  "case": "15BR002_e9d1aff6",
+  "tiles": 1566,
+  "seconds": 39.7,
+  "ok": true
+ },
+ {
+  "case": "18BR008_04b7ce57",
+  "tiles": 0,
+  "seconds": 161.3,
+  "ok": false
+ },
+ {
+  "case": "20BR004_05973e85",
+  "tiles": 0,
+  "seconds": 12.3,
+  "ok": false
+ },
+ {
+  "case": "11BR056_f50afbf7",
+  "tiles": 0,
+  "seconds": 8.8,
+  "ok": false
+ },
+ {
+  "case": "22BR006_852387c3",
+  "tiles": 2377,
+  "seconds": 78.2,
+  "ok": true
+ },
+ {
+  "case": "06BR003_16ad71d4",
+  "tiles": 5207,
+  "seconds": 103.9,
+  "ok": true
+ },
+ {
+  "case": "14BR002_f621f95a",
+  "tiles": 0,
+  "seconds": 65.6,
+  "ok": false
+ },
+ {
+  "case": "11BR040_39a7d8e9",
+  "tiles": 0,
+  "seconds": 575.3,
+  "ok": false
+ },
+ {
+  "case": "22BR001_12105ecb",
+  "tiles": 2219,
+  "seconds": 71.0,
+  "ok": true
+ },
+ {
+  "case": "01BR004_b655d72a",
+  "tiles": 0,
+  "seconds": 38.6,
+  "ok": false
+ },
+ {
+  "case": "01BR008_d3dd2b5e",
+  "tiles": 0,
+  "seconds": 223.7,
+  "ok": false
+ },
+ {
+  "case": "03BR004_09ba12bb",
+  "tiles": 0,
+  "seconds": 555.4,
+  "ok": false
+ },
+ {
+  "case": "11BR074_9ce7e01a",
+  "tiles": 0,
+  "seconds": 764.4,
+  "ok": false
+ },
+ {
+  "case": "15BR004_d36c2ec2",
+  "tiles": 0,
+  "seconds": 38.3,
+  "ok": false
+ },
+ {
+  "case": "11BR019_96f058df",
+  "tiles": 0,
+  "seconds": 792.8,
+  "ok": false
+ },
+ {
+  "case": "13BR003_55d5cb5d",
+  "tiles": 0,
+  "seconds": 25.1,
+  "ok": false
+ },
+ {
+  "case": "18BR006_aeba13e3",
+  "tiles": 0,
+  "seconds": 22.1,
+  "ok": false
+ },
+ {
+  "case": "11BR052_9d21c72e",
+  "tiles": 0,
+  "seconds": 83.8,
+  "ok": false
+ },
+ {
+  "case": "11BR033_c214eade",
+  "tiles": 0,
+  "seconds": 45.9,
+  "ok": false
+ },
+ {
+  "case": "11BR016_bc7066a1",
+  "tiles": 9618,
+  "seconds": 206.6,
+  "ok": true
+ },
+ {
+  "case": "11BR078_3004ad74",
+  "tiles": 920,
+  "seconds": 16.8,
+  "ok": true
+ },
+ {
+  "case": "11BR041_db45eb89",
+  "tiles": 2531,
+  "seconds": 52.2,
+  "ok": true
+ },
+ {
+  "case": "11BR075_9a3d1cc1",
+  "tiles": 7149,
+  "seconds": 145.2,
+  "ok": true
+ },
+ {
+  "case": "11BR080_cdd63da9",
+  "tiles": 0,
+  "ok": false,
+  "error": "WsiDicomFileError: WsiDicomReadIO(K:\\TCGA-BRCA\\cptac_brca\\dcm_selected\\11BR080_cdd63da9\\22354243-d702-454c-808a-a7884c67c17c.dcm): No sequence delimiter tag"
+ },
+ {
+  "case": "27BR002_5e007e89",
+  "tiles": 2076,
+  "seconds": 36.2,
+  "ok": true
+ }
+]

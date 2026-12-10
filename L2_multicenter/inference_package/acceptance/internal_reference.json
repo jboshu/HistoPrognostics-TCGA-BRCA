@@ -1,0 +1,27 @@
+{
+ "source": "test_predictions_157.csv (internal test set, n=157)",
+ "note": "min/max used by QC SCORE_OUT_OF_INTERNAL_RANGE flag",
+ "ranges": {
+  "image": {
+   "min": 0.3297,
+   "max": 0.6371,
+   "mean": 0.4888,
+   "p25": 0.4531,
+   "p75": 0.5164
+  },
+  "fusion": {
+   "min": 0.3277,
+   "max": 0.8502,
+   "mean": 0.5328,
+   "p25": 0.4763,
+   "p75": 0.5873
+  },
+  "clinical": {
+   "min": 0.2193,
+   "max": 0.9665,
+   "mean": 0.522,
+   "p25": 0.3791,
+   "p75": 0.6507
+  }
+ }
+}

@@ -1,0 +1,6158 @@
+[
+ {
+  "id": "007df8da-3d8c-497d-b7d3-3a02596f9577",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "22BR005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 16759,
+    "primary_diagnosis": "Infiltrating duct and lobular carcinoma",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "01026cf5-8582-4864-8e89-111c05660eb6",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV028",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "019424bc-fca2-4e61-b272-b0bf0acc4c04",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 25549,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "02089be7-4152-4ee0-a3a5-2624c5dee644",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO010",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "029d5599-d239-4163-a12a-2c7eaf88b88b",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "18BR002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 23390,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0452414f-42e4-4db2-9d64-85692fa9a9bb",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO053",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "068743f4-024a-4c06-b0f2-ff7d6c0a231e",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV028",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "07ac108d-4f71-4049-832c-f800c3e6c047",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV011",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "085fbb0b-0924-4c26-a240-94b13d1742b6",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV018",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0864cc7a-c9b6-46d0-9018-1e1597df89fa",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR018",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 19862,
+    "primary_diagnosis": "Infiltrating lobular carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0adbbca3-7efe-42b4-b41a-cbd99239527c",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR022",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 17763,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0b85b532-ea92-4103-9356-4bdc7a04db6d",
+  "primary_site": "Retroperitoneum and peritoneum",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV025",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0bb7be19-e7c9-46f2-b1b3-f83f3b213475",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "15OV001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0c947786-b0a8-4e14-beaf-64ed292fc79d",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO059",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0ca5d41e-1cd3-4cae-a83e-edfcac4f060f",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "09BR004",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 27496,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0ed2be8e-1d7b-4a08-9740-f642377d58c9",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV058",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0ed45fd5-b6e7-443d-b312-11d40037ec12",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO028",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage I",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0f277939-aad8-48c8-9653-37c08ec8b021",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV029",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0f875052-cf76-45f2-9c76-021ee605479d",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV057",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0f8ac7bc-6b51-477c-bc1b-cab58b4ce769",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "01CO015",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage I",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "0ff88a49-6164-48a5-a106-cc2196dc8c55",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO058",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "105207ab-1d59-4fb8-b1d1-50d7fc79f190",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV050",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "10d107f1-6056-4354-93c3-9c2da12afbd0",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "16CO002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "116115d7-9ebb-4830-86ff-1daf3a0da9f0",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV053",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "11d2b6ee-9b77-458d-a186-44a097a8055d",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR042",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 26067,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "11ed8b7d-2483-4b5e-9893-3376d1d49672",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV049",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "11fb5957-a5ab-424e-bd60-1100ae5814f6",
+  "primary_site": "Retroperitoneum and peritoneum",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV004",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "123baebc-615b-434d-96cc-0e5de344e85d",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "20CO003",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IVA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "13546f31-27a6-4549-8165-126c7d847c2a",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV013",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "13b5719b-8dd1-4b2a-871f-8bed2cf48d34",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR024",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 29473,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "143daf5b-2378-4b5c-888c-43a6c802fbc9",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "01CO006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "14cca285-5fbb-45c8-bbd3-3a901154a1e3",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV017",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1521ff7d-3781-439d-a4af-3acd83734b3b",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV015",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "152f9e71-a437-4a4b-8c58-3ffcda41904b",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR016",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 28530,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "16614d46-172b-479c-992b-e80a8e9a2c59",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "01BR009",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "195089d6-f4c3-4c07-8409-40bb7c2626d8",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR029",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 22599,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "19b12db3-4dfd-494e-bf60-38d91a7cbad4",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "03BR004",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 32363,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "19d3c861-8a5f-49a2-acc0-b55b25465c35",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "01BR023",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1a114bb5-b3de-4e8e-8038-6436c70781ff",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV039",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "not reported",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1a3b63ca-a818-4d0c-bd6f-0c6fd637e1f4",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR038",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 17215,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1a7f8669-43c7-479c-95fb-a889365afe53",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "20BR005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 17276,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1b7c9675-1512-41e4-8c2f-7c0ef78e0140",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "16CO003",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1c43fd26-93f7-4ac8-84fe-e861bca119d9",
+  "primary_site": "Retroperitoneum and peritoneum",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV015",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1c545cda-2a3a-41bd-9f99-e3712e31ecdd",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV037",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1cc8a9c8-d8f6-4803-96a0-ecbfe5e0da22",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 19892,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1cf38bb3-2808-4734-b611-5d8519406bb4",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "22CO004",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1de87b90-c404-4b01-aa3c-5a91f987c8bd",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "16BR012",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 14599,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1e4cce58-5a8e-4bc7-98ac-2daad7721a6b",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "26OV010",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1e8ca30b-0bd0-426f-b2fd-2a84f3c0df26",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV044",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1ecaf581-7f41-444f-8918-f63d568319a2",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "06CO001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "not reported",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1eef079e-d5cd-4a0c-a9b5-525865aa7847",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "20BR007",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 19679,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1f6f6c63-1202-4b8c-9b13-f27f9022d556",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "01BR040",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 14599,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1fbdc684-9d1c-4728-9847-3de428336660",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV027",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "1fe09e41-2ce0-4e8f-a05b-868afa54247d",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV044",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "20122442-13a9-425d-a35c-88b77c998862",
+  "primary_site": "Retroperitoneum and peritoneum",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV029",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "20527e43-a185-4a21-9ac9-f9603bba54c9",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR011",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 26097,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "206fc122-71e4-4601-8841-ffe3843636d1",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV010",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "20a34346-8dd2-4890-8fb1-5a08257c1ed5",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "09CO015",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "227d0588-648f-4d7d-b536-4260d031f42f",
+  "primary_site": "Rectum",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO014",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "244b7d18-3975-45e6-b159-63e634749a3b",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV008",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "247a73c6-318c-4a1b-bdd9-70e224340cb9",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO061",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "26e77e24-e20c-4b17-b038-e33663d72056",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV051",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "271ff03f-1367-4654-9d67-4456e1ff4eb3",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "21BR001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "27e868aa-dbf2-42b3-889d-72f17787b965",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "06BR003",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 27374,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "not reported",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "296336a2-8f88-4a26-8c34-7cdf22dd8f9c",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "29b8969f-09ec-493d-a8b7-6109e453cf23",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO043",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "29de0047-aca8-4b3d-b626-77e593977e30",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV045",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "2ab368b4-f003-4781-866e-52f6a4e65a76",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "03BR005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 22417,
+    "primary_diagnosis": "Infiltrating lobular carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "2af3bcd7-505f-4352-9862-8f5f45aa3e63",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR026",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 26097,
+    "primary_diagnosis": "Infiltrating lobular carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "2bba44c1-8268-47ff-831a-f96e133c4058",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "18BR004",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 28013,
+    "primary_diagnosis": "Infiltrating duct and mucinous carcinoma",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "2c8ff3ae-ef06-4e3c-b198-fb8f57ebbd61",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "14OV011",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "2cdf166f-eaf4-4347-ad5e-aca8c2ffb394",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR020",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 13687,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "2d03b036-d027-471a-b1f6-ec53e1958a8e",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "18BR017",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 26492,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "2d8bdfa4-d738-4163-8ba7-79b6ef6443b4",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "20CO004",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "2d978192-eaa8-4868-b646-13a2567978d9",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO072",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "2e174f9b-290f-444f-b16e-530085416b13",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV030",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "2e3b5fb5-a0d0-4427-a871-3cf6a2f32e04",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO053",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "2e7888ab-8b46-42a1-b4a6-c75e2a4337fd",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "100004028",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 17945,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "30a71873-6790-433e-83d9-7770ff3f52db",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR056",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 19284,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "328f0b4d-49ef-4295-9560-aa1909118397",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR003",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 19527,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "332ccd88-530f-418c-9a7f-0b4bee506632",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO060",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "35920ef3-51ee-47f7-af63-2e278cc33951",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "20BR008",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 26249,
+    "primary_diagnosis": "Intraductal papillary carcinoma",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "35e72ed7-d7a0-4720-af25-ad4336fa7d89",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV022",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "36079a28-dfac-435d-a2f0-e00f653494bd",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV036",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "383ccc9f-e0b2-418c-88a2-a803cdab5b7f",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR072",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 25793,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "38bb0083-a307-4cc7-b15b-581f6c678482",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV033",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "not reported",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "393c1317-3a1c-400f-99c6-9fca3ff7d0ec",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "20CO001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "39887620-f9ce-44d8-a7e7-0e8721556a80",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR051",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 23877,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "39df45ff-87f7-4781-90b7-e1ea2f15a9d3",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV049",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "3b121ffd-f119-45fc-bd8c-41f0eed88e6d",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO042",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "3b84fb21-3bfc-449e-9ec8-447b8db21c4b",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR027",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 27770,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "3cb572fd-ce9c-416a-b4da-427875bbf9c9",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage I",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "3ce93f85-bd4a-4085-9ac9-77149835e9bd",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR040",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 24667,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "3db258bb-3e47-4fec-9aef-2352d3c232ed",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR058",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 15329,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "4077ccb6-ff96-44c7-b77f-2a548e60de20",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR019",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 22173,
+    "primary_diagnosis": "Infiltrating duct and lobular carcinoma",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "41e4a515-77b3-42f1-ab2a-ce8c4648f8e5",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR047",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 21595,
+    "primary_diagnosis": "Infiltrating lobular carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "420d40ba-e71a-495f-a5fa-7bd1b9a7dcc7",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "26OV008",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "426aede7-3fc5-4cf8-9d24-735da96402e9",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV023",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "43536ecc-b3a9-4644-89c8-308e101044f6",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR054",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 30781,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "437f0cc5-0af8-4e95-b283-625ee12078ff",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "43aed9d1-189d-4570-8ff8-9cce86e2e125",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "09CO006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage I",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "4427bb34-26c9-45e3-84ab-a2bb27f24062",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO027",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "44ecd34b-aa2b-4ce1-ab23-c64aee162f69",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "15CO002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "462eb01a-81c9-4f6b-b88b-71898c412a6a",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR055",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 30903,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "46bab896-cce4-40d2-aee9-006234ec03e2",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV019",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "46ca1147-0e6c-42bb-bcec-0cb1260d1a29",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "06BR006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 18614,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "not reported",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "474f6d2d-0818-489e-96a0-e76dd9f0b512",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "09CO018",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "47e0846d-2310-40ee-b57c-9a65848d85b4",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO047",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "485a9225-48b0-4f4e-a59a-299046e2e992",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "20OV005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "4b355c1d-4202-4291-93ec-7882e702bd20",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "03BR011",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 25945,
+    "primary_diagnosis": "Invasive lobular carcinoma",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "4c640f79-0207-4cc1-9792-19ea34b35f3d",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "01CO005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "4df205bf-ad0a-408e-bbfe-2f807fad2e3e",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV024",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "4e3e8c0f-80b6-418c-b7a8-8aa75ecfc9b4",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR069",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 23755,
+    "primary_diagnosis": "Infiltrating lobular carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "4eddfec9-b5aa-4768-8bbc-329d474a514b",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "14BR005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 28530,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "4ef2b643-d21d-425c-964c-1d182d8ce53d",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR042",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 14599,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "4f552cb7-0380-4918-82ea-1f38562406b9",
+  "primary_site": "Retroperitoneum and peritoneum",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV026",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "52e4305e-1ff0-4a92-a38a-136696eb8968",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV046",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "533b908a-e79e-4f77-8fae-ad6a21fa3f25",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR023",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 21322,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "53c60788-10b1-4ba1-afdd-63376587b7cb",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV042",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "54e89878-a1bc-4f5a-9d68-4842a469586e",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "01BR015",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 12774,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "5576ffbb-4968-40f2-a401-847ef581eacc",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "14BR014",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 21565,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "567fc9e3-17a6-42b1-a896-5e9a9507d1d8",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "01BR010",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "57ba7281-a126-4b47-82fa-c59e4135421d",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "22CO006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "57cde438-e272-4582-8a56-b67e7e4fa0af",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "100004012",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 19253,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "57ff0524-fa08-42db-affe-56eccde87973",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO007",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "587c95be-5f0a-45d6-b5fd-f089ea1ffaec",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR055",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 20531,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "5978194e-dfd2-4666-b716-a0f7d6e36566",
+  "primary_site": "Breast",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "11BR050",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 19709,
+    "primary_diagnosis": "Mucinous carcinoma",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "59b8a334-51b4-46f6-868d-c420aaa0eafb",
+  "primary_site": "Breast",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "01BR043",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 21747,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage II",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "5b3f59e9-2c80-421c-bbdd-7cd5a8b6c6ab",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "18BR007",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 23359,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "5c2b9799-4caa-407e-88fb-c198fec0bc83",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO033",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "5d2828ae-b10d-4b11-83f2-f9cc0c36a7f3",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO052",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "5e0774ff-d53d-45d3-b8d7-b0e7f7a72a9d",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR017",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 27283,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "5e36a35a-b0f1-4a91-9790-4e469306d08e",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO048",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "5e55cf3e-9f95-4b8c-8212-b540da3047cb",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO044",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "5fa8593c-ca74-4651-8ede-7ab38a35107a",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO050",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "5ff51096-968b-480f-a2c7-574279855265",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR059",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 16759,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "60f872b3-79e2-4628-959d-aa45f47f4c00",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "09CO019",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage I",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "611615b2-e6d8-4b3c-8e0c-c115aa97c9d1",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV018",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "6223da27-571c-4ace-80d7-9245693382f3",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "11OV002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "62282c3f-ead2-4c5f-bcc3-e4a69f7de242",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "09BR007",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 28287,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "629551c4-ee46-4d2c-9b34-e6d9245b83ad",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "13BR009",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 27374,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "63b22dd9-244e-4396-8b9a-e9317692033f",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "09CO008",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "63bf10ca-59ad-4454-90ce-c7e263b71691",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "18BR006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 22721,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "6489dcd2-c128-42e0-941e-e0a4a931cbda",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "20BR002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 32872,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "663e72e4-86d4-4723-a164-6b412ddb002b",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR051",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 23603,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "669f883d-1653-475e-9014-68289c12571d",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "03BR012",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 16942,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "67704f0c-36c1-47c5-a23e-ab97b3f43975",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO022",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IVA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "67b32dea-a1e5-4054-b736-cad3905ac795",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR003",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 13717,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "6870f4c7-9a54-4e57-aaa8-08d7e40ece2f",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 18249,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "68ec7e12-7f4f-442b-a257-bf61f0819a5a",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR013",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 25549,
+    "primary_diagnosis": "Infiltrating lobular carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "68f99d2b-5a98-4cd8-8192-5f36fab4221b",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "26OV011",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "6b343732-324e-49a8-bdcb-71c5e4bc6936",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV054",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "6bc807d5-9057-4ce8-bcd0-e9aa7306c6db",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO055",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "6bcf1d92-5779-4a68-8ce5-9f429696bde0",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "01CO013",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage I",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "6c5d179f-97da-4d57-bc5e-8a731aafd939",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO020",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "6ce866aa-fc04-4353-b598-0ab5b65c968a",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO045",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "6daf646c-183d-46ed-8967-e781cfc96a04",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO041",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "6f493081-5bd6-4d07-9a36-b775eda105e1",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV018",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "717b4704-523e-4b75-8bc9-24dde2812c8e",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "01BR031",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 22264,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage III",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "718dff52-0d0b-48d6-89c1-cf594a6ab883",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV045",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "71ed013a-1394-45d2-b831-402847049e71",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR014",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 14356,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7212d772-6938-4a6d-b7d1-a58c191ac88c",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "09BR005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 14143,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7217da36-c919-4631-9a7e-ae38bb295d58",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "01CO008",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "742033a6-ba74-4871-9046-14972d6676e4",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV017",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "75f1fa96-385f-4f5d-b422-1d184f4d8b56",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO008",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "76d72a27-a410-45e9-954f-394bb32bac91",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV041",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "771110e5-c366-4ace-bdd3-a3453e01f6a7",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "03BR013",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 19010,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "not reported",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "776a5ffa-6bba-49a2-a4d8-54051c19cd70",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO007",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7a7e3e40-e6d8-4367-bc91-976273fc8b9e",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO048",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7a802e34-3e39-4e87-86c3-15bc90338d55",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "604",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 14964,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7b9ae31b-3b14-45c5-a1ef-ba5abf634f0f",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR043",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 13352,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7bb1ffc6-785f-4d78-9832-6bc54c6325a0",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO033",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7c9be5dd-8ab4-4160-873c-65fb9c9100b4",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO045",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7cee15a6-0f80-42c8-9120-322226def3fc",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7d22fe4f-0867-483f-80cc-ae505555e1b7",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO079",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7d590355-3ed0-47d4-b300-8ae79e950463",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR052",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 22751,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7d7fba6d-9bbb-44a6-b91c-ca97277e49b2",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV040",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7e06a271-ede9-40dc-a5f1-6eebaa82de8b",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV021",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7e89e67a-6376-41ee-8022-e9445e3fbfc7",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV029",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "7f0a6ddd-1585-4fd6-afe5-ad11b4b4041a",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR004",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 19892,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "80d143d2-abbd-4a58-8bc3-171adeadaf6a",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO026",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "81837e35-f3c3-4b80-8db8-0dc4001c1661",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "09CO011",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage I",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "81ca3541-79df-479f-bc55-3840386bf064",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "01CO022",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage I",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "82ba31a6-dd05-4f6f-88d9-8f961822d732",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV012",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "83753d99-9074-4fd1-b37d-a2092aeb071a",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "03BR010",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 28652,
+    "primary_diagnosis": "Infiltrating lobular carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "83a99225-3034-4db7-a171-f073dbb087ca",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV010",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "8474446e-55b6-4acf-8a6c-4ecaf20e789c",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "18BR016",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 26918,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "848d4e80-9658-4f99-bcdb-e3f7275bb72d",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV039",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "8569f0ba-0f77-4a53-af49-127604bec479",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV063",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "857845ca-096c-40ed-8edc-ab4572688280",
+  "primary_site": "Retroperitoneum and peritoneum",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV023",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "85d50423-d090-47d6-8561-e9a6d75d76e6",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO062",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IVA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "86118217-85bd-4b8e-9995-ddeaa87722f6",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR015",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 21869,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "8a44e623-e199-445f-96de-0e7a5c336a1b",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV033",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "american indian or alaska native",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "8afe366c-aa0a-435d-ad3f-f82910b447fc",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "01BR042",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 21139,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage II",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "8b14bdf6-b522-4249-80f6-e3a7e8578029",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR016",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 11284,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "8b87e1ea-7386-4da7-9df7-8e16e6113f37",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV008",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "8beaf23a-9e0e-4fc1-b604-5de8c857fbd9",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV032",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "8ed0c11f-83c8-43c0-b85d-b6ecfe9d9d50",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR031",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 17002,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "8eee2518-57c0-4ee8-b72d-49c3187d7e1a",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV030",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "8f201354-29ea-41ea-b1ec-71525b272f3f",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR030",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 18462,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "937e9453-e195-42a6-820c-4b3d62797a89",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR028",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 20196,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "9433a83d-b999-4b6d-9ef2-4fda00afa2bf",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO020",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "9672bd02-c6f4-4884-9c3c-ec62abd2f0ea",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV013",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "9705a94f-8707-46f5-a25a-aa746dc323a6",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "01CO001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "975fdd59-bcd8-4eff-a040-b9c68ebf88b5",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "01BR033",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 14599,
+    "primary_diagnosis": "Infiltrating lobular carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage III",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "97c217f6-b1d3-4835-93d8-790120d122a7",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO030",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "983709db-c219-472a-876f-ae87c4094778",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "1488",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 18249,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "997475b1-6648-494a-9322-79aa17be272e",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO039",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "99aac7ae-4f88-459e-9c2c-c56ac7b44d8f",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR073",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 23572,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "99d74447-9236-438c-8543-e876b4daa8bf",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV039",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "9ac281b9-012c-42d8-a551-fc89f7d0e352",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR045",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 22264,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "9b82dcc2-d132-48ed-8527-1a54dbb9dbe8",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "01BR030",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 30659,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "9c6f433a-ca9e-4590-8a7b-6ddb69cc1398",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV017",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "9d33308f-f7cc-420e-9116-b9a95068d045",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "26OV013",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "9d4c57e1-fdca-431e-b628-36a9a16f698d",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "11OV009",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "9d942495-f74c-4345-bc19-5016ee2799e0",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "15CO001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "9e2600ab-06f2-450c-98ab-9776197fe80b",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "05BR004",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a0331238-103d-4475-84b3-04eab2c5246a",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "14CO002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage II",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a0bfef36-6e6f-4d61-8f50-b379aa96c8ac",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "15BR003",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a1c7b7b9-b8c8-48c3-9420-55497f9318fd",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "01BR017",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 16424,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage III",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a27f603b-1922-4057-a9f3-823386cced32",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO057",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a311e4e7-0512-47e7-b74e-cbd8f2ccdd68",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "09CO005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a313ced2-f402-41ec-96e8-6f3da137d9bf",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "18BR010",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 14934,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a4436c53-6132-45c7-b44d-eeea8370ff44",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "14CO005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a62780a3-6c35-4aca-bdce-5b08708d8c68",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO029",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a701a3bb-aaa6-41a3-9e38-d1472d39eb21",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "01BR032",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 15329,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a7deae0d-38d2-46e4-a90b-f79f57fd2808",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "26OV002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a801ee0a-d0a1-47e0-b9d1-6dbe3c026474",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "21CO006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage I",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a8792151-962d-4fd8-ac94-2761a52d9406",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "03BR006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 15512,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "not reported",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a89f79e5-b2b4-4a90-acb4-5d1365146532",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV048",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "a903dfb4-ae2b-4041-ad11-59568412b81f",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO054",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "aa2186de-7030-4ffd-b7c5-66c6c9cd15c4",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR044",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 22903,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "aa529cf5-9837-495d-9d5d-6c81460cbac1",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV040",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "aa6ca4cf-aad7-48d5-855b-3aff763ff527",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV036",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "ac0e972b-8702-4d8f-8a49-4d768384c9f1",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO031",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "aca05259-4b08-413b-a118-9520ccc5a3b4",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR009",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 23299,
+    "primary_diagnosis": "Infiltrating lobular carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "ad641013-add2-4dcc-984b-302e1f35fa1f",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR010",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 12957,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "adc1d8b6-a4a2-4cc1-a662-a587e2708ad5",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "18BR009",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 23177,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "af7b9ab4-fe96-43be-ac63-0721d3689fe2",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV047",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "afa4d52a-45e6-4efa-96ba-60a9780ffd2c",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR031",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 18432,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "afae8dce-294a-4108-bb28-376f804ae5c4",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "01BR025",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 22629,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "afe2a69e-3b2e-49a8-9ed9-915d8ad2cc69",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR053",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 22477,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b05e56ca-a092-489f-90bb-64246cae3e7d",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR044",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 17519,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b127b826-fab9-4551-9300-efb5542621d3",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV036",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b1503cca-6b10-4d48-8990-bca6dce159a6",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "21CO007",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IV",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b295d458-952a-42af-9f7f-2c07e895990c",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b38e6e7c-877f-44eb-aef7-04af61f96469",
+  "primary_site": "Retroperitoneum and peritoneum",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV027",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b5327171-0105-403e-9b91-125eecb02389",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "13OV003",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b62d28df-c579-4ba9-8687-4e7fdf91d974",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "24CO005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage III",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b65f5676-150d-4ff5-b26d-74bc6d6827ad",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO044",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IVA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b669039b-722d-4088-8a59-70e82e1857d5",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO070",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b6d07707-90e4-4356-8011-10ddb28ce567",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR058",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 23937,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b72a4172-f197-4261-a48e-6b013cb6fe3a",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO019",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b7840eba-5b8c-4352-8fa6-3bf4bab19c1a",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO003",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage II",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b8448568-a404-4563-85ca-d655cadbf07d",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b9337dee-3bdb-49b2-90e4-97249e30418d",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV041",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "b9e2bb4d-fc89-4eca-83eb-59351c081c58",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "09CO013",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "bb9cd9c5-7392-4b61-9545-f03fbc17d567",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "16CO006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IVA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "be37f1f7-2f98-4f74-bc04-6dd2ae2afcad",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "01BR001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 20074,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c0cef5fc-0c80-4812-aece-97c351747f26",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR032",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 18067,
+    "primary_diagnosis": "Infiltrating lobular carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c17ddbe9-0957-4c3d-9c2e-846fc5a9aee0",
+  "primary_site": "Retroperitoneum and peritoneum",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV041",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c2126c09-0465-43c1-bae1-a50e83d5f7d0",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c30d2040-4ba5-40b0-9898-79c7c2e13477",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO035",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c30d383e-7102-4add-a21a-e23b59f63906",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "01CO019",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c3a430fe-641e-4b7b-884e-9735908692d6",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV019",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c5421e34-e5c7-4ba5-aed9-146a5575fd8d",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "09CO022",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c548752a-095a-413e-b99d-dd8b6412b924",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR049",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 16729,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c587c2fd-79e9-4cfa-952c-c2955749de38",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "100002921",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 21534,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c5b7917d-5290-48a6-baa5-fcdcdcc7cfb1",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO015",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c6006435-8e68-4d7f-9d6b-ebac520c1361",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV011",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c7a17d4a-3e91-46a4-94a4-4d6fc86406cf",
+  "primary_site": "Other and unspecified female genital organs",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c94ca480-957d-4deb-ae9a-c2134c7c55e9",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "18BR019",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 24819,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "c9f6168b-6f2d-4e4a-8c5f-620f8a67c84b",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "16CO012",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage I",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "caf0bcda-98b4-4ef9-a1b5-10f7a95e08fc",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "cbbd64b3-258c-4639-9462-d1b08f4ffc25",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV040",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "cc9fc1de-4a63-4d6d-8a55-1209b66f1de4",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "06CO002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "not reported",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "ce3c8b98-e275-4cfd-a379-940d675a564b",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "01BR018",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 24089,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "ce6606f2-caa7-45bc-aa49-0649efc11634",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO036",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "cee465f1-3162-49de-ba8c-29b2f989a7bb",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV014",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "cfec89bd-e9f3-4f49-ba94-fa94d097710f",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO021",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IVA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "d10080e2-8d8e-40bf-95f5-23f03cd22d85",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO032",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "d19544b1-94ca-41dc-a88a-9e72ca1ceb92",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO037",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "american indian or alaska native",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "d1b16f15-66a6-49fa-ba51-6f21e4af77f1",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR012",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 28226,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "d251c783-fc16-4a87-a3bb-5a6f6d77f343",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "22BR006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 19922,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "d550ffeb-5655-4f30-9437-4374c8ea38d1",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "03BR002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 22112,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "d5d39517-70df-414f-b3a9-d29c3bf0e5a6",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR074",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 24150,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "d7e3db60-1891-494b-81cb-5412cab99f5d",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV008",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "d8919e26-2ca9-4d13-99b0-9fe03b41ab56",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV023",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "d89c0960-7290-4f05-a7d9-4b9e1826fc0a",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR043",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 18249,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "d8e4e548-b2fb-4d79-9cc0-566e70e629e7",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "20CO007",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "d90249dc-40e8-449e-a24a-6d461f29f632",
+  "primary_site": "Retroperitoneum and peritoneum",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "22OV001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "da26a094-aecd-4553-8848-985da04eee66",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "18BR003",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 24029,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "dc8e3901-b845-4419-8f76-d31750eacf60",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV013",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "dce11427-271c-4428-b1ed-a4dfc993d84a",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "06BR005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 21169,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "not reported",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "de970d08-9907-464c-8175-47f6d2be62e0",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "13OV004",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "df839822-120c-457e-a9e1-0a0fdef8665f",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR080",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 24941,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "df907ef8-3c26-4c50-8a87-ee8290296117",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "26OV009",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "e0c2f173-135f-49bc-a215-e6ca80c4b605",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "27CO004",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "e2549d98-1b68-4c4d-b7f6-311fdd05b260",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "14BR008",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 24089,
+    "primary_diagnosis": "Infiltrating lobular carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "e27ed8dc-a819-4929-a063-bd4a3b099011",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "100003304",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 22112,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "e37910a4-a49c-479b-998a-3b64a15e7942",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR009",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 15877,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIC",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "e3c49ac5-d5eb-4b88-8a71-5f43494470c7",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "09BR001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "e4ce89ef-bcaa-418a-8a6b-3602793b9bbf",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "01BR020",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "not reported",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "e4ec615f-c4e9-4cea-9856-151bf2eeb8ad",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "01CO014",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "e6915db0-7c89-484d-8f9f-15cca68b82fc",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "01BR008",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "e7e2597f-c6a3-4bdc-9daa-d17fc8ab9f76",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV005",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "e8f9c4c3-531f-4ef4-a0d5-dd6f07913287",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO037",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "e965a8fa-a257-4fd7-8bbb-a0f134c0c7d3",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "14CO003",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "eb48f7f4-e0a2-4edc-ae4d-c1976e6a6331",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "05BR038",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 19040,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "eb4a9253-7a69-4ff8-ad93-8171a5641e70",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR075",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 28956,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "edd33e63-0ee3-4e84-8dfd-93a8ebb225ec",
+  "primary_site": "Retroperitoneum and peritoneum",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV007",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "ee726188-31d4-4e9b-bc6e-7545a0ea19ee",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "eec4f9d0-3675-4182-9505-480901330119",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO032",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "efa6ad77-da3d-4763-9662-47a5ab3b695e",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO039",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "efc15407-78da-4c08-9fbf-2b02c17894b4",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "02OV035",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "efd0c8b6-ae7c-44cd-81fd-aaba58d83c2f",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR060",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 19284,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f14bae4c-bbfa-476a-aaf7-955c02715bdc",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO034",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f169018a-e95d-4f32-a807-da64ea3b83e2",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "18OV001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f2752dae-cad9-486d-95cf-dcbde49936ea",
+  "primary_site": "Breast",
+  "disease_type": "Squamous Cell Neoplasms",
+  "submitter_id": "01BR044",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 30994,
+    "primary_diagnosis": "Squamous cell carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage III",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f38c9f27-5f40-4930-9a41-4a3fc55fd4a2",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO054",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage I",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f3d1c75b-97a7-476a-8e49-621a7b7dff5e",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO011",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f3edbd5b-4ca2-4d21-abc9-afbd0f727153",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO077",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f49a5dc1-7138-4f09-a3d1-0df641e4004a",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "20BR006",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 23877,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f502e00b-e025-481b-9593-a6f7b363b63b",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV055",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f519900c-de82-4aff-9a19-c7c645c2a834",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "21BR010",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 25914,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f5fadba8-639a-4ed1-9e01-8ce0109a8e89",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "20BR001",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 29929,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f603ce39-4669-4b91-b3ab-41afb51d3f6c",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "06BR014",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 18614,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "not reported",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f60b31e6-dc47-44e0-8d49-42170430b2d8",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO018",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f6157b6e-e5c7-480a-bdc6-62f7d36a649c",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "01BR027",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 29199,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "black or african american",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f61c2eb6-c7a9-4831-9f42-1cc2a68d441b",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR025",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 28257,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f76d41a1-6a21-4641-a5b3-3e008f009d80",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV046",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f7b4fe9b-e73d-47c9-8ae2-de21f43f20c1",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "09CO014",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f82b8134-65bc-47f5-9627-ca8b6ed9fc8b",
+  "primary_site": "Breast",
+  "disease_type": "Ductal and Lobular Neoplasms",
+  "submitter_id": "11BR036",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": 18736,
+    "primary_diagnosis": "Infiltrating duct carcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f8400a0c-624e-48fa-8a18-e4fe04eebcac",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "01BR026",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "f871f7ce-620c-4edc-a15b-1473326a5ae1",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "11CO051",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "faf8cebd-72ad-4da2-b55e-73cddd8dafff",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "01OV045",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "fb3f8ed1-cc6f-406b-8b3d-a5eeff0b4196",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "17OV034",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "fbad4165-ac84-44ed-8688-47f93fee5957",
+  "primary_site": "Breast",
+  "disease_type": "Not Reported",
+  "submitter_id": "21BR002",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Not Reported",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "fbc8bd0f-bd23-4609-8e5a-3e28155aeabd",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO047",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage I",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "fbd12b4b-5244-4c50-959b-595581b85952",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "05CO049",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIA",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "fc1c474a-93d1-4faf-9180-cb4136043ef9",
+  "primary_site": "Ovary",
+  "disease_type": "Cystic, Mucinous and Serous Neoplasms",
+  "submitter_id": "04OV031",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Serous adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Not Reported",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "asian",
+   "age_at_index": null
+  }
+ },
+ {
+  "id": "febf2e61-6d4c-48c0-8cbc-a2006e8b08fd",
+  "primary_site": "Colon",
+  "disease_type": "Adenomas and Adenocarcinomas",
+  "submitter_id": "16CO011",
+  "diagnoses": [
+   {
+    "age_at_diagnosis": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "ajcc_pathologic_stage": "Stage IIIB",
+    "tumor_grade": "Not Reported"
+   }
+  ],
+  "demographic": {
+   "race": "white",
+   "age_at_index": null
+  }
+ }
+]

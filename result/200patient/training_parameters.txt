@@ -1,0 +1,162 @@
+================================================================================
+TCGA-BRCA 200-Patient Feasibility Experiment -- Training Parameters & Config
+================================================================================
+
+Date: 2026-07-04
+Pipeline: HistoPrognostics 3-stage (WSI -> Tiles -> DenseNet121 Embeddings -> NMIL)
+GPU: AMD Radeon RX 7900 XTX (ROCm 7.2.1, PyTorch 2.9.1+rocm7.2.1)
+
+================================================================================
+1. DATA CONFIGURATION
+================================================================================
+
+Cohort:
+  - Total patients: 200
+  - Train: 140 (No_Recurrence=116, Recurrence=22, missing=2)
+  - Val:    20 (No_Recurrence=17, Recurrence=3)
+  - Test:   40 (No_Recurrence=33, Recurrence=6, missing=1)
+  - Class ratio (No:Yes): ~5.4:1
+
+Tile extraction:
+  - Magnification: 20x
+  - Source: Front ROI only
+  - Directory: G:\TCGA-BRCA\data\extracted_tiles_front_20x
+  - Regions: G:\TCGA-BRCA\data\extracted_tiles_front_20x_regions
+
+Embeddings (DenseNet121, 1024-dim):
+  - Config 0 (ImageNet pretrained):
+      E:\work\HistoPrognostics-main\contrastive\data\embeddings_front_20x_imagenet
+  - Config 4 (Unsupervised contrastive):
+      E:\work\HistoPrognostics-main\contrastive\data\embeddings_front_20x_unsupervised
+  - Config 5 (Weakly supervised / BCG):
+      E:\work\HistoPrognostics-main\contrastive\data\embeddings_front_20x_bcgweak
+
+Patient split file: G:\TCGA-BRCA\patient_set_split.xlsx
+Clinical data file: G:\TCGA-BRCA\clinical_data.xlsx
+  - Clinical features used: Age, Gender, ER_status
+
+Known data issues:
+  - TCGA-A2-A0SV.npy in unsupervised embeddings has corrupted shape (1,1)
+    instead of expected (N, 1024). Skipped by validation in datasets_nmil.py.
+    Affects exp02/exp05/exp06/exp07: 139/140 training patients used.
+
+================================================================================
+2. NMIL MODEL ARCHITECTURE
+================================================================================
+
+Network: Nested Multi-Instance Learning (NMIL)
+  - Input: 1024-dim tile embeddings (+ 3 clinical features for multimodal)
+  - Neurons layer 1: 1024
+  - Neurons layer 2: 4096
+  - Neurons layer 3: 2048
+  - Attention neurons 1: 1024
+  - Attention neurons 2: 4096
+  - Dropout rate: 0.2
+  - Max instances per bag: 64
+
+Aggregation methods:
+  - attentionMIL: Hierarchical attention-based pooling (exp01-05)
+  - mean: Mean pooling across instances (exp06)
+  - max: Max pooling across instances (exp07)
+
+Classes: [No_Recurrence, Recurrence]
+
+================================================================================
+3. TRAINING PARAMETERS
+================================================================================
+
+Optimizer: SGD
+Learning rate: 0.01
+Scheduler: True (enabled)
+Loss function: Tversky loss
+  - Tversky alpha: 0.9
+  - Tversky gamma: 2
+Class weights: True (enabled, to handle imbalance)
+Virtual batch size: 1
+
+Epochs: 200 (max)
+Iterations (folds): 5
+Criterion for best model: AUC (validation)
+
+Early stopping:
+  - Enabled: True
+  - Condition: (epoch >= best_epoch + 30) AND (epoch >= 100)
+  - Min training: 100 epochs before early stop can trigger
+
+Data augmentation: False
+
+================================================================================
+4. EXPERIMENT DEFINITIONS
+================================================================================
+
+exp01_imagenet_imgonly:
+  - Embedding: ImageNet pretrained (config 0)
+  - only_images: True, only_clinical: False
+  - Aggregation: attentionMIL
+
+exp02_unsupervised_imgonly:
+  - Embedding: Unsupervised contrastive (config 4)
+  - only_images: True, only_clinical: False
+  - Aggregation: attentionMIL
+
+exp03_weak_imgonly:
+  - Embedding: Weakly supervised / BCG (config 5)
+  - only_images: True, only_clinical: False
+  - Aggregation: attentionMIL
+
+exp04_clinical_only:
+  - Embedding: N/A (not used, argparse requires path)
+  - only_images: False, only_clinical: True
+  - Aggregation: attentionMIL
+
+exp05_multimodal:
+  - Embedding: Unsupervised contrastive (config 4)
+  - only_images: False, only_clinical: False
+  - Aggregation: attentionMIL
+
+exp06_mean_pool:
+  - Embedding: Unsupervised contrastive (config 4)
+  - only_images: True, only_clinical: False
+  - Aggregation: mean
+
+exp07_max_pool:
+  - Embedding: Unsupervised contrastive (config 4)
+  - only_images: True, only_clinical: False
+  - Aggregation: max
+
+================================================================================
+5. CODE BUG FIXES APPLIED
+================================================================================
+
+All fixes applied to E:\work\HistoPrognostics-main\mil\ before experiments:
+
+1. main_nmil.py -- argparse bool parsing:
+   - Added str2bool() function to correctly parse True/False strings
+   - Replaced all type=bool with type=str2bool
+
+2. datasets_nmil.py -- patient_keys list:
+   - Fixed patient_keys to use list(self.D.keys()) for consistent indexing
+
+3. datasets_nmil.py -- only_clinical patient-level indexing:
+   - Fixed __next__ to use correct patient-level indexing for clinical-only mode
+
+4. train_nmil.py -- torch.squeeze(x) in multimodal:
+   - Fixed squeeze operation in test_instance_level_classification
+
+5. datasets_nmil.py -- embedding shape validation:
+   - Added ndim/shape check after np.load() to skip corrupted embeddings
+   - Skips patients where embeddings.ndim != 2 or shape[1] != 1024
+
+6. run_200patient_experiments.py -- DIR_RESULTS path:
+   - Used os.path.join(r'path', '') to add single trailing separator
+   - Avoids double-backslash bug on Windows
+
+================================================================================
+6. SOFTWARE VERSIONS
+================================================================================
+
+Python: 3.x (via .venv_rocm)
+PyTorch: 2.9.1+rocm7.2.1
+GPU: AMD Radeon RX 7900 XTX
+OS: Windows 10/11
+Key packages: numpy, pandas, scikit-learn, matplotlib, openpyxl

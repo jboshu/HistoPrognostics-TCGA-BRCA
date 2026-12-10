@@ -1,0 +1,1 @@
+{"epoch": 67, "AUCtest": 0.5172, "acc_test": 0.725, "f1_test": 0.4948, "k2_test": -0.0092, "AUCval": 0.7157, "acc_val": 0.75, "f1_val": 0.6416, "k2_val": 0.3056, "acc_ins": 0.0, "f1_ins": 0.0, "k2_ins": 0.0}

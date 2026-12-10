@@ -1,0 +1,71 @@
+{
+ "n_holdout_scored": 262,
+ "n_valid_label": 261,
+ "models": [
+  {
+   "model": "image",
+   "AUC": 0.5161,
+   "AUC_CI95": [
+    0.39,
+    0.6394
+   ],
+   "Cindex_DFI": 0.5442,
+   "Cindex_DFI_CI95": [
+    0.3825,
+    0.7178
+   ],
+   "Cindex_PFI": 0.4807,
+   "KM_logrank_p_DFI": 0.07928
+  },
+  {
+   "model": "fusion",
+   "AUC": 0.67,
+   "AUC_CI95": [
+    0.5606,
+    0.7715
+   ],
+   "Cindex_DFI": 0.6682,
+   "Cindex_DFI_CI95": [
+    0.5116,
+    0.8005
+   ],
+   "Cindex_PFI": 0.6785,
+   "KM_logrank_p_DFI": 0.02389
+  },
+  {
+   "model": "clinical",
+   "AUC": 0.6989,
+   "AUC_CI95": [
+    0.5932,
+    0.7942
+   ],
+   "Cindex_DFI": 0.6979,
+   "Cindex_DFI_CI95": [
+    0.542,
+    0.8267
+   ],
+   "Cindex_PFI": 0.7124,
+   "KM_logrank_p_DFI": 0.00753
+  }
+ ],
+ "delong_vs_internal": {
+  "image": {
+   "internal_AUC": 0.7411,
+   "external_AUC": 0.5161,
+   "z": 2.544,
+   "p": 0.011
+  },
+  "fusion": {
+   "internal_AUC": 0.7943,
+   "external_AUC": 0.67,
+   "z": 1.59,
+   "p": 0.1119
+  },
+  "clinical": {
+   "internal_AUC": 0.767,
+   "external_AUC": 0.6989,
+   "z": 0.869,
+   "p": 0.3847
+  }
+ }
+}

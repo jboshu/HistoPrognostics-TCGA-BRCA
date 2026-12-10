@@ -1,0 +1,22 @@
+Title
+
+Classification Report
+
+               precision    recall  f1-score   support
+
+No_Recurrence     0.8021    0.6687    0.7294    347459
+   Recurrence     0.0775    0.1444    0.1009     66996
+
+     accuracy                         0.5840    414455
+    macro avg     0.4398    0.4066    0.4151    414455
+ weighted avg     0.6850    0.5840    0.6278    414455
+
+
+Confusion Matrix
+
+[[232347 115112]
+ [ 57320   9676]]
+
+Kappa
+
+-0.13861270949051496

@@ -1,0 +1,76 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying predictions, please cite both the software and the article below."
+type: software
+title: "HistoPrognostics: frozen external and cross-site validation of WSI-based breast cancer recurrence prediction"
+abstract: >-
+  Analysis code and frozen model weights for a rigorous internal-external validation study of
+  histology-based recurrence prediction in TCGA-BRCA. The release covers tissue tiling, frozen
+  Phikon-v2 feature extraction, nested multiple-instance learning, the single-variable ablation
+  chain, survival analyses, the leave-one-site-out cross-site experiment, a label-free
+  cross-consortium replication in CPTAC-BRCA, every figure script, and a frozen offline
+  inference package with SHA-256 weight manifests.
+authors:
+  - family-names: "Shu"
+    given-names: "Jianbo"
+    affiliation: >-
+      Beijing Cancer Hospital & Beijing Institute for Cancer Research, Key Laboratory of
+      Carcinogenesis and Translational Research (Ministry of Education), Beijing 100142, China
+    # First author
+  - family-names: "Lu"
+    given-names: "Yi"
+    affiliation: >-
+      Science and Technology Department, Beijing Tiantan Hospital, Capital Medical University,
+      Beijing 100070, China
+    # Co-second author (equal contribution)
+  - family-names: "Liu"
+    given-names: "Limin"
+    affiliation: >-
+      Beijing Cancer Hospital & Beijing Institute for Cancer Research, Key Laboratory of
+      Carcinogenesis and Translational Research (Ministry of Education), Beijing 100142, China
+    # Co-second author (equal contribution)
+  - family-names: "Wang"
+    given-names: "Lei"
+    affiliation: >-
+      Beijing Cancer Hospital & Beijing Institute for Cancer Research, Key Laboratory of
+      Carcinogenesis and Translational Research (Ministry of Education), Beijing 100142, China
+    # Co-second author (equal contribution)
+  - family-names: "Heng"
+    given-names: "Fanxiu"
+    affiliation: >-
+      Beijing Cancer Hospital & Beijing Institute for Cancer Research, Key Laboratory of
+      Carcinogenesis and Translational Research (Ministry of Education), Beijing 100142, China
+    # Corresponding author
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/jboshu/HistoPrognostics-TCGA-BRCA"
+keywords:
+  - computational pathology
+  - whole slide imaging
+  - breast cancer
+  - recurrence prediction
+  - multiple instance learning
+  - external validation
+  - negative results
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.TODO"
+    description: "Zenodo archive DOI — fill in after the first GitHub release (see code_repo_setup.md)"
+references:
+  - type: article
+    title: >-
+      Histology-based prognostic signals fail to generalize beyond clinical variables in breast
+      cancer recurrence prediction: systematic model development and frozen external validation
+      on TCGA-BRCA
+    # status: unpublished while under review; update with the journal DOI on acceptance.
+    authors:
+      - family-names: "Shu"
+        given-names: "Jianbo"
+      - family-names: "Lu"
+        given-names: "Yi"
+      - family-names: "Liu"
+        given-names: "Limin"
+      - family-names: "Wang"
+        given-names: "Lei"
+      - family-names: "Heng"
+        given-names: "Fanxiu"

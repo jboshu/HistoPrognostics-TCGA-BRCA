@@ -1,0 +1,21 @@
+方法,出处,年份,任务类型,指标,数值,数据集,可对比性备注
+本研究-图像only(NMIL mean-pool+linear+Phikon-v2),"拟投稿",2026,复发二分类,AUC,"0.7324±0.0051(5折CV)",TCGA-BRCA(783例),本论文主基线
+本研究-图像+临床融合,"拟投稿",2026,复发二分类,AUC,"0.7856±0.0141(5折CV)",TCGA-BRCA(783例),本论文全局最优
+本研究-临床only(logistic回归),"拟投稿",2026,复发二分类,AUC,0.7654,TCGA-BRCA(783例),表格数据最佳实践基线
+Deep-BCR-Auto,arXiv,2024,复发二分类,AUROC,0.827,TCGA-BRCA,复发预测最直接可比;OSU外部队列0.832
+Deep-BCR-Auto,arXiv,2024,复发二分类,AUROC,0.832,OSU外部队列,外部验证参考值
+wsi2rppa,npj Breast Cancer,2024,生存预测,C-index,报告值见原文,TCGA-BRCA+CPTAC-BRCA,与本研究最同型(对比学习+注意力MIL+Cox);需复核原文数值
+RlapsRisk BC,Nature Communications,2025,复发/转移,合并临床C-index,0.81,非TCGA队列,临床里程碑;H&E补充/替代基因检测叙事模板
+SurvPath,CVPR,2024,生存预测,C-index,0.660(5队列平均)/0.701(BRCA单队列另报),TCGA-BRCA等5队列,多模态基线;单队列数值多来源不一,需注明
+MCAT,ICCV,2021,生存预测,C-index,约0.670,TCGA-BRCA等,多模态注意力基线(必比)
+MOTCAT,ICCV,2023,生存预测,C-index,约0.686,TCGA-BRCA等,MCAT演进版
+SurvMamba,IEEE/arXiv,2025,生存预测,C-index,"0.737±0.014",TCGA-BRCA(869例),2025年BRCA多模态最直接可比
+MDCS-MoAME,CVPR,2026,生存预测,C-index,"0.7383(5队列平均)",TCGA-BRCA等5队列,2026年SOTA;统一协议参考
+MG-CMA,IEEE,2026,生存预测,C-index,0.781,TCGA-BRCA全量,当前公开最高之一
+MM-SurvNet,IEEE ISBI,2024,生存预测,C-index,"0.64±0.06",TCGA-BRCA(249张WSI,ER+),直接数据集基线
+CP-fuse,Elsevier,2025,生存预测,C-index,"0.760±0.021(PFS,100次10折CV)",TCGA-BRCA,严格评估协议参考
+CHIEF,Nature,2024,生存预测,C-index,约0.74(跨癌种平均),32个外部队列,特征提取/预后上限参照
+PORPOISE,Cancer Cell,2022,生存预测,C-index,按癌型报告(BRCA强项),TCGA 14癌型,泛癌多模态开创基线
+OTSurv,MICCAI,2025,生存预测,C-index,平均绝对提升3.6%,6个WSI生存基准,单模态WSI(无需组学)2025 SOTA
+M2Surv,arXiv,2025,生存预测,C-index,较SOTA提升>2.3%,TCGA-BRCA等5队列,模态缺失鲁棒性参考
+Nat Commun 2026乳腺癌多模态, Nature Communications,2026,无病间隔,C-index,"0.71[0.68-0.75]",8161例(含TCGA-BRCA),真实世界临床可比基线;优于21基因检测(0.61)

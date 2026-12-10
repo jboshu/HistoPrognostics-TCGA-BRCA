@@ -1,0 +1,4 @@
+patient_id,Age,Gender,ER_status,PR_status,HER2_status,Stage,Grade
+HOSP-0001,62,FEMALE,Positive,Positive,Negative,Stage II,Infiltrating Ductal Carcinoma
+HOSP-0002,55,FEMALE,Negative,Negative,Positive,Stage III,Infiltrating Lobular Carcinoma
+HOSP-0003,71,FEMALE,Positive,Negative,Negative,Stage I,Mixed Histology (please specify)

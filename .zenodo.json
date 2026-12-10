@@ -1,0 +1,34 @@
+{
+  "_comment": "Fill every TODO before creating the GitHub release. Zenodo reads this file to mint the DOI.",
+  "title": "HistoPrognostics: frozen external and cross-site validation of WSI-based breast cancer recurrence prediction",
+  "description": "<p>Analysis code and frozen model weights for a rigorous internal-external validation study of histology-based recurrence prediction in TCGA-BRCA.</p><p>The release contains: tissue tiling and ROI selection, frozen Phikon-v2 feature extraction, nested multiple-instance learning, the single-variable ablation chain, post-hoc and end-to-end survival analyses, the leave-one-site-out cross-site experiment, all figure-generation scripts, per-patient predictions for every validation layer, and an offline inference package with SHA-256 weight manifests.</p><p>Headline result: the image model collapses to chance on both a random holdout (AUC 0.516) and under institution-level splitting (0.506), while clinical-pathological variables retain the more transportable signal.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "GPL-3.0",
+  "creators": [
+    {
+      "name": "TODO, TODO",
+      "affiliation": "TODO",
+      "orcid": "0000-0000-0000-0000"
+    }
+  ],
+  "contributors": [],
+  "keywords": [
+    "computational pathology",
+    "whole slide imaging",
+    "breast cancer",
+    "recurrence prediction",
+    "multiple instance learning",
+    "external validation",
+    "Phikon-v2",
+    "TCGA-BRCA"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/TODO/histoprognostics",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Third-party Phikon-v2 weights are not redistributed; see README for the upstream download step."
+}

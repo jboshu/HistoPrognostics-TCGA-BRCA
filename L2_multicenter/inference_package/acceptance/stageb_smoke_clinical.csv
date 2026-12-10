@@ -1,0 +1,2 @@
+patient_id,Age,Gender,ER_status,PR_status,HER2_status,Stage,Grade
+TCGA-A7-A26H,72,FEMALE,Positive,Negative,Positive,Stage II,Infiltrating Ductal Carcinoma
