@@ -3,6 +3,50 @@
 > 目标：为稿件 "Code availability" 拿到一个可引用、可归档的软件 DOI。
 > 当前状态：项目**还不是 git 仓库**，配置文件已就位（`.gitignore` / `CITATION.cff` / `.zenodo.json` / `README.md`）。
 
+## Zenodo DOI 是什么
+
+Zenodo 是 CERN 运营的开放科研存档库。你**不需要单独注册申请**：只要把 Zenodo 和你的 GitHub
+账号连起来，之后每次在 GitHub 打一个 Release（比如 `v1.0.0`），Zenodo 会自动把那一刻的代码
+打包存档，并**立刻铸造一个永久 DOI**，形如 `10.5281/zenodo.1234567`。
+
+它和 GitHub 的区别：
+
+| | GitHub 仓库 | Zenodo DOI |
+|---|---|---|
+| 可被删除/改名 | 可以 | 存档不可变 |
+| 期刊是否认可为「可引用成果」 | 通常不认 | **认** |
+| 版本固定 | 分支会移动 | 每个 Release 一个 DOI |
+
+所以论文里写 "code archived at doi:10.5281/zenodo.XXXXXXX" 才有分量；只写一个 GitHub 链接，
+审稿人和编辑都可能要求补充可引用标识。
+
+**两个 DOI 要分清**：Zenodo 会同时给 *concept DOI*（永远指向最新版）和 *version DOI*
+（指向具体这一版）。论文里引用 **version DOI**。
+
+**当前状态：DOI 还不存在**，因为还没做「Zenodo 授权 + 发 Release」这两步。这不是遗漏，
+而是顺序问题——必须先有代码推上去，才能发 Release。
+
+---
+
+## 当前状态（2026-12-10）
+
+已完成（本机）：
+- 仓库地址确定为 https://github.com/jboshu/HistoPrognostics-TCGA-BRCA
+- `git init` 完成，`.gitignore` 已补三轮排除规则，**428 个文件 / 57.4 MB**
+- 已排除、但绝不能误提交的内容：Phikon-v2 权重（1.16 GB）、`contrastive/models/*.pth`、
+  `mil/results/*.pth`（每个 80 MB）、原始切片、缓存嵌入、`.qoder/`、`.workbuddy/`
+- 本地提交完成：`f50e585 Initial release: analysis code, frozen weights, and released predictions`
+- `CITATION.cff` 已填真实作者与单位、MIT 许可、仓库地址；`.zenodo.json` 已就位
+- 推送命令已启动（走 127.0.0.1:7897 代理，57 MB 需要几分钟）
+
+待你操作：
+1. 确认 push 成功（`git ls-remote origin` 应能看到 `refs/heads/main`）
+2. Zenodo 授权仓库（下面的第 5 步第 1 条）
+3. 发 GitHub Release `v1.0.0`
+4. 拿到 DOI 后回填三处（第 6 步）
+
+---
+
 ## 已准备好的文件
 
 | 文件 | 作用 | 需要你填的 |

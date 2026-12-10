@@ -52,10 +52,10 @@ keywords:
   - multiple instance learning
   - external validation
   - negative results
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.TODO"
-    description: "Zenodo archive DOI — fill in after the first GitHub release (see code_repo_setup.md)"
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+#     description: "Zenodo archive DOI — uncomment and fill in after the v1.0.0 GitHub release is deposited"
 references:
   - type: article
     title: >-
