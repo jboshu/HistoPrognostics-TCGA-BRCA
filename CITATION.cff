@@ -52,10 +52,10 @@ keywords:
   - multiple instance learning
   - external validation
   - negative results
-# identifiers:
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXX"
-#     description: "Zenodo archive DOI — uncomment and fill in after the v1.0.0 GitHub release is deposited"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25028706"
+    description: "Zenodo archive DOI for version v1.0.0"
 references:
   - type: article
     title: >-
