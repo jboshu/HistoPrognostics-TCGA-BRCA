@@ -121,6 +121,6 @@ GPL-3.0. See `LICENSE`.
 
 ## Citation
 
-Archived at Zenodo: [10.5281/zenodo.25081395](https://doi.org/10.5281/zenodo.25081395) (concept DOI [10.5281/zenodo.25028705](https://doi.org/10.5281/zenodo.25028705)).
+Archived at Zenodo: [10.5281/zenodo.25081991](https://doi.org/10.5281/zenodo.25081991) (concept DOI [10.5281/zenodo.25028705](https://doi.org/10.5281/zenodo.25028705)).
 
 See `CITATION.cff`. Please cite both the software archive (Zenodo DOI) and the article.

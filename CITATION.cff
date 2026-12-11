@@ -54,7 +54,7 @@ keywords:
   - negative results
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25081395"
+    value: "10.5281/zenodo.25081991"
     description: "Zenodo archive DOI for version v1.0.0"
 references:
   - type: article
