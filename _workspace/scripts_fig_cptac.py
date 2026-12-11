@@ -87,7 +87,7 @@ def main():
     layers, cptac = load_scores()
     names = list(layers.keys())
     fig = plt.figure(figsize=(7.4, 2.45))
-    gs = fig.add_gridspec(1, 4, width_ratios=[1.55, 0.95, 0.95, 1.0], wspace=0.62)
+    gs = fig.add_gridspec(1, 4, width_ratios=[1.55, 1.05, 0.95, 1.0], wspace=0.72)
 
     # ---- (a) score distributions ----
     ax = fig.add_subplot(gs[0, 0])
@@ -125,7 +125,7 @@ def main():
         ax.text(i + dx, v + 0.0013, f'{v:.4f}', ha=ha, fontsize=5.6,
                 fontweight='bold' if i == 3 else 'normal',
                 color=C_IMG if (i == 3 and len(sds) == 4) else (C_IMG if i == 3 else INK))
-    ax.set_xticks(x, ['Int', 'L1', 'TSS', 'C20', 'C40'], fontsize=5.6)
+    ax.set_xticks(x, ['Int', 'L1', 'TSS', 'C20', 'C40'], fontsize=5.0)
     ax.set_ylabel('Score SD')
     ax.set_ylim(0, max(sds) * 1.20)
     ax.set_title('b | Variance ladder', loc='left', **PANEL)
@@ -154,7 +154,7 @@ def main():
     ax.set_ylabel('Score SD')
     ax.set_ylim(0, max(vals) * 1.32 if vals else 1)
     ax.set_xlabel('tiles below / above median', labelpad=1.5, fontsize=6.0)
-    ax.set_title('c | Not sparsity', loc='left', **PANEL)
+    ax.set_title('c | Tissue quantity', loc='left', **PANEL)
     despine(ax)
 
     # ---- (d) score by stage ----
