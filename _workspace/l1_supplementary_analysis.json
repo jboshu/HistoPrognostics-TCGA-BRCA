@@ -1,0 +1,137 @@
+{
+ "note": "L1 外部验证补充分析 (A1NF 补齐后 stage3 完整重推理, DeLong 为修复版函数; 配对bootstrap/QC 基于 262 例新结果重算)",
+ "n_internal_test": 157,
+ "n_internal_events": 23,
+ "n_external_valid": 261,
+ "n_external_events": 29,
+ "score_stats": {
+  "image_internal": {
+   "mean": 0.4888,
+   "std": 0.0582,
+   "min": 0.3297,
+   "max": 0.6371,
+   "pos_mean": 0.5337,
+   "neg_mean": 0.4811,
+   "auc": 0.7411
+  },
+  "image_external": {
+   "mean": 0.4886,
+   "std": 0.0249,
+   "min": 0.4174,
+   "max": 0.553,
+   "pos_mean": 0.4889,
+   "neg_mean": 0.4885,
+   "auc": 0.5161
+  },
+  "fusion_internal": {
+   "mean": 0.5328,
+   "std": 0.0978,
+   "min": 0.3277,
+   "max": 0.8502,
+   "pos_mean": 0.6349,
+   "neg_mean": 0.5153,
+   "auc": 0.7943
+  },
+  "fusion_external": {
+   "mean": 0.5602,
+   "std": 0.1228,
+   "min": 0.3828,
+   "max": 0.8822,
+   "pos_mean": 0.6149,
+   "neg_mean": 0.5533,
+   "auc": 0.67
+  },
+  "clinical_internal": {
+   "mean": 0.522,
+   "std": 0.18,
+   "min": 0.2193,
+   "max": 0.9665,
+   "pos_mean": 0.6832,
+   "neg_mean": 0.4943,
+   "auc": 0.767
+  },
+  "clinical_external": {
+   "mean": 0.5268,
+   "std": 0.2127,
+   "min": 0.2136,
+   "max": 0.972,
+   "pos_mean": 0.6458,
+   "neg_mean": 0.5119,
+   "auc": 0.6989
+  }
+ },
+ "paired_bootstrap_external": {
+  "fusion_vs_image": {
+   "delta": 0.154,
+   "ci95": [
+    -0.006,
+    0.3049
+   ],
+   "p": 0.0532
+  },
+  "clinical_vs_image": {
+   "delta": 0.1829,
+   "ci95": [
+    0.0067,
+    0.356
+   ],
+   "p": 0.041
+  },
+  "clinical_vs_fusion": {
+   "delta": 0.0289,
+   "ci95": [
+    -0.0108,
+    0.0751
+   ],
+   "p": 0.181
+  }
+ },
+ "score_stage_corr_external": {
+  "image_ensemble": {
+   "spearman_rho": 0.0102,
+   "p": 0.870002
+  },
+  "fusion_ensemble": {
+   "spearman_rho": 0.5315,
+   "p": 0.0
+  },
+  "clinical_ensemble": {
+   "spearman_rho": 0.671,
+   "p": 0.0
+  }
+ },
+ "image_vs_clinical_score_corr_external": {
+  "spearman_rho": -0.0209,
+  "p": 0.7372
+ },
+ "failed_slide": {
+  "pid": "TCGA-E9-A1NF",
+  "status": "RESOLVED - 已重下载(md5 校验)补齐并重跑全管线",
+  "original_reason": "TIFF IFD 损坏(下载器 md5 字段名错误导致校验失效)",
+  "clinical": "Stage II, Mixed Histology, recurrence=Yes, DFI event@90d",
+  "tiles": 10306
+ },
+ "sensitivity_A1NF_before_vs_after": {
+  "image_AUC": [
+   0.5286,
+   0.5161
+  ],
+  "fusion_AUC": [
+   0.682,
+   0.67
+  ],
+  "clinical_AUC": [
+   0.7102,
+   0.6989
+  ],
+  "image_KM_logrank_p_DFI": [
+   0.04217,
+   0.07928
+  ],
+  "delong_image_p": [
+   0.0172,
+   0.011
+  ],
+  "note": "补齐该复发事件后结论不变且 image 坍缩更显著; image KM 显著性消失(p 0.042->0.079)"
+ }
+}
