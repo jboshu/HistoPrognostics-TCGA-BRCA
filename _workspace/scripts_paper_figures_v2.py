@@ -345,7 +345,7 @@ def fig3():
     ax.set_ylim(0, peak * 1.42)
     ax.text(0.97, 0.97, 'solid = internal test\ndashed = external holdout',
             transform=ax.transAxes, fontsize=5.7, ha='right', va='top', color=GRAY)
-    ax.text(0.03, 0.97, 'group-mean separation\ninternal   0.053\nexternal   0.001',
+    ax.text(0.03, 0.97, 'group-mean separation\ninternal   0.053\nexternal   0.000',
             transform=ax.transAxes, fontsize=5.7, ha='left', va='top', color=INK,
             bbox=dict(fc='#FFF8E1', ec='#D6B656', lw=0.6, boxstyle='round,pad=0.32'))
     ax.set_xlabel('Image model P(recurrence)')

@@ -14,12 +14,18 @@ OUT = r'E:\work\HistoPrognostics-main\_workspace\04_manuscript_for_docx.html'
 
 
 def inline(t):
-    """Inline formatting. Escape first, then apply markers (markers are ASCII so safe)."""
+    """Inline formatting. Escape first, then apply markers (markers are ASCII so safe).
+
+    Escaped asterisks (\\*) are literal: protect them with a placeholder before emphasis
+    parsing, otherwise two author initials or two footnote marks pair up as italics.
+    """
     t = html.escape(t)
+    t = t.replace('\\*', '@@AST@@')
     t = re.sub(r'`([^`]+)`', r'<code>\1</code>', t)
     t = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', t)
     t = re.sub(r'(?<![\*\w])\*([^*\n]+)\*(?![\*\w])', r'<em>\1</em>', t)
     t = re.sub(r'(?<![\w_])_([^_\n]+)_(?![\w_])', r'<em>\1</em>', t)
+    t = t.replace('@@AST@@', '*')
     return t
 
 
