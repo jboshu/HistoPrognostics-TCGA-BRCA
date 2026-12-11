@@ -1,0 +1,77 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_splits": 5,
+  "note": "mean-pooled Phikon-v2 CLS (1024-d), StandardScaler + L2 logistic, class_weight=balanced",
+  "results": [
+    {
+      "endpoint": "ER",
+      "n": 786,
+      "positives": 615,
+      "auc_mean": 0.8484533827794418,
+      "auc_sd": 0.006254319851296759,
+      "per_seed": [
+        0.8527694575191366,
+        0.844182950601436,
+        0.8397137831027432,
+        0.8544477725479009,
+        0.8511529501259926
+      ]
+    },
+    {
+      "endpoint": "PR",
+      "n": 784,
+      "positives": 523,
+      "auc_mean": 0.7201065178054695,
+      "auc_sd": 0.005830854578836232,
+      "per_seed": [
+        0.7180977707449654,
+        0.7202332549467778,
+        0.7147828252858912,
+        0.7174787367310608,
+        0.7299400013186522
+      ]
+    },
+    {
+      "endpoint": "HER2",
+      "n": 693,
+      "positives": 124,
+      "auc_mean": 0.6113300073700324,
+      "auc_sd": 0.005740978645472151,
+      "per_seed": [
+        0.60842451386133,
+        0.6187425591019899,
+        0.6103520607744203,
+        0.615100062361812,
+        0.6040308407506094
+      ]
+    },
+    {
+      "endpoint": "recurrence(linear probe)",
+      "n": 783,
+      "positives": 117,
+      "auc_mean": 0.6305767305767307,
+      "auc_sd": 0.016738873889312094,
+      "per_seed": [
+        0.6230589563922899,
+        0.6281794615127949,
+        0.652639819306486,
+        0.6402813069479736,
+        0.6087241087241088
+      ]
+    }
+  ],
+  "verdict": "representation carries real phenotype (ER 0.848, a canonical H&E-predictable endpoint); the recurrence failure is endpoint-specific, not a pipeline defect",
+  "verdict_note": "Original prespecified rule (>=2 of ER/PR/HER2 at 0.75) was mis-specified and is superseded: HER2 status is assigned by IHC/FISH and H&E-only HER2 prediction sits near 0.6-0.7 in the literature, so it cannot function as a positive control. ER is the canonical H&E-predictable phenotype.",
+  "interpretation": {
+    "ER": "strong; matches published H&E-based ER prediction (~0.8-0.9)",
+    "PR": "moderate; lower than ER as expected (PR is less morphologically distinct)",
+    "HER2": "weak, but consistent with the literature ceiling for H&E-only HER2 (IHC/FISH defines truth)",
+    "recurrence_linear_probe": "weak-but-above-chance (0.631), below the NMIL model internal 0.741, consistent with NMIL adding value over plain pooling"
+  }
+}

@@ -62,3 +62,13 @@ _workspace/figures_v1_backup/
 contrastive/models/
 mil/results/
 L2_multicenter/inference_package/weights/phikon-v2/
+
+# ---- internal submission strategy and manuscript-in-progress (never public) ----
+_workspace/04_manuscript.md
+_workspace/04_manuscript_for_docx.html
+_workspace/05_submission_package.md
+_workspace/08_journal_decision.md
+_workspace/09_evaluation_response.md
+_workspace/10_fix_schedule.md
+npj Digital Medicine/
+result/200patient/DEEP_RESEARCH_optimization_strategy.md
