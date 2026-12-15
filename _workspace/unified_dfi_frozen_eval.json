@@ -1,0 +1,104 @@
+{
+ "Internal test|DFI": {
+  "image": {
+   "C": 0.518,
+   "AUC5": 0.496,
+   "cases5": 7
+  },
+  "fusion": {
+   "C": 0.653,
+   "AUC5": 0.366,
+   "cases5": 7
+  },
+  "clinical": {
+   "C": 0.694,
+   "AUC5": 0.418,
+   "cases5": 7
+  }
+ },
+ "Internal test|PFI": {
+  "image": {
+   "C": 0.527,
+   "AUC5": 0.502,
+   "cases5": 16
+  },
+  "fusion": {
+   "C": 0.696,
+   "AUC5": 0.508,
+   "cases5": 16
+  },
+  "clinical": {
+   "C": 0.713,
+   "AUC5": 0.515,
+   "cases5": 16
+  }
+ },
+ "L1 holdout|DFI": {
+  "image": {
+   "C": 0.544,
+   "AUC5": 0.673,
+   "cases5": 19
+  },
+  "fusion": {
+   "C": 0.668,
+   "AUC5": 0.693,
+   "cases5": 19
+  },
+  "clinical": {
+   "C": 0.698,
+   "AUC5": 0.715,
+   "cases5": 19
+  }
+ },
+ "L1 holdout|PFI": {
+  "image": {
+   "C": 0.481,
+   "AUC5": 0.624,
+   "cases5": 24
+  },
+  "fusion": {
+   "C": 0.679,
+   "AUC5": 0.698,
+   "cases5": 24
+  },
+  "clinical": {
+   "C": 0.712,
+   "AUC5": 0.731,
+   "cases5": 24
+  }
+ },
+ "TSS|DFI": {
+  "image": {
+   "C": 0.466,
+   "AUC5": 0.47,
+   "cases5": 36
+  },
+  "fusion": {
+   "C": 0.7,
+   "AUC5": 0.624,
+   "cases5": 36
+  },
+  "clinical": {
+   "C": 0.643,
+   "AUC5": 0.557,
+   "cases5": 36
+  }
+ },
+ "TSS|PFI": {
+  "image": {
+   "C": 0.53,
+   "AUC5": 0.534,
+   "cases5": 67
+  },
+  "fusion": {
+   "C": 0.685,
+   "AUC5": 0.63,
+   "cases5": 67
+  },
+  "clinical": {
+   "C": 0.621,
+   "AUC5": 0.572,
+   "cases5": 67
+  }
+ }
+}
