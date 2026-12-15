@@ -43,7 +43,7 @@ authors:
     # Corresponding author
 version: "1.0.0"
 date-released: "2026-12-10"
-license: MIT
+license: GPL-3.0-only
 repository-code: "https://github.com/jboshu/HistoPrognostics-TCGA-BRCA"
 keywords:
   - computational pathology

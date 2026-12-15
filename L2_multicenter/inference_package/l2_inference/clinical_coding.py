@@ -20,9 +20,37 @@ def _is_nan(x):
     return isinstance(x, float) and math.isnan(x)
 
 
+def _norm_key(k):
+    return str(k).strip().lower()
+
+
+def _lookup(parameter, value):
+    """Exact match first (the frozen training-time mapping), then a case-insensitive
+    and whitespace-stripped match. Returns None when the value is not a known category."""
+    d = CLINICOPATH_DICT.get(parameter)
+    if d is None:
+        return None
+    if value in d:
+        return float(d[value])
+    key = _norm_key(value)
+    for k, v in d.items():
+        if _norm_key(k) == key:
+            return float(v)
+    return None
+
+
 def encode_value(parameter, value):
-    """编码单个临床变量值，返回 float。严格复现 datasets_nmil 行为。"""
-    # pandas 读入的 NaN / None
+    """Encode one clinical variable.
+
+    Behaviour for values that appeared in the development cohort is unchanged (exact
+    dictionary lookup first, so the frozen encoding is reproduced bit-for-bit).
+    Two cases that previously mapped silently to class 0 now raise, because class 0 is
+    itself a meaningful category (for example, an unrecognised stage would become stage I
+    and lowercase "her2 positive" became negative):
+      * an unrecognised category (e.g. "Stage IIA" when the dictionary has only I/II/III/IV);
+      * an out-of-range age.
+    Missing values (None/NaN) still receive the explicit `missing` code, as in training.
+    """
     if value is None or _is_nan(value):
         if parameter in ('Yrs_age', 'Age'):
             return 0.0
@@ -30,14 +58,19 @@ def encode_value(parameter, value):
 
     if parameter in ('Yrs_age', 'Age'):
         try:
-            return float(value) / 100.0
+            age = float(value)
         except (TypeError, ValueError):
-            return 0.0
+            raise ValueError(f"{parameter}: non-numeric age {value!r}")
+        if not (0.0 <= age <= 120.0):
+            raise ValueError(f"{parameter}: age {age} outside 0-120")
+        return age / 100.0
 
-    d = CLINICOPATH_DICT.get(parameter)
-    if d is not None and value in d:
-        return float(d[value])
-    return 0.0
+    code = _lookup(parameter, value)
+    if code is None:
+        allowed = list(CLINICOPATH_DICT.get(parameter, {}).keys())
+        raise ValueError(
+            f"{parameter}: unrecognised value {value!r}; allowed categories are {allowed}")
+    return code
 
 
 def encode_row(row, clinical_parameters):
